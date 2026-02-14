@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3e5f5;
+  height: 100vh;
+}
+
+.header {
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.chat {
+  padding: 20px;
+}
+
+.bot {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  width: fit-content;
+}
+
+.themes {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.themes button {
+  border: none;
+  padding: 10px 14px;
+  border-radius: 50%;
+  font-size: 18px;
+}
+.bot {
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 10px rgba(200, 100, 200, 0.5);
+  }
+  to {
+    box-shadow: 0 0 20px rgba(200, 100, 200, 0.9);
+  }
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  font-weight: bold;
+}
+
+#settings {
+  display: none;
+  padding: 20px;
+}
+
+#settings button {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+}
+.typing {
+  font-size: 14px;
+  opacity: 0.6;
+  margin-top: 8px;
+  display: none;
+  font-style: italic;
+}
+.typing::after {
+  content: "";
+  animation: dots 1.5s steps(3, end) infinite;
+}
+
+@keyframes dots {
+  0% { content: ""; }
+  33% { content: "."; }
+  66% { content: ".."; }
+  100% { content: "..."; }
+}
+.about {
+  margin-top: 30px;
+  font-size: 14px;
+  opacity: 0.75;
+  text-align: center;
+}
